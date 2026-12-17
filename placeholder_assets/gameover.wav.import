@@ -3,12 +3,12 @@
 importer="wav"
 type="AudioStreamWAV"
 uid="uid://c3awfd5b4qlxy"
-path="res://.godot/imported/gameover.wav-98c95c744b35280048c2bd093cf8a356.sample"
+path="res://.godot/imported/gameover.wav-b9b563135d6778df6f92c65fe3b00ccf.sample"
 
 [deps]
 
-source_file="res://art/gameover.wav"
-dest_files=["res://.godot/imported/gameover.wav-98c95c744b35280048c2bd093cf8a356.sample"]
+source_file="res://placeholder_assets/gameover.wav"
+dest_files=["res://.godot/imported/gameover.wav-b9b563135d6778df6f92c65fe3b00ccf.sample"]
 
 [params]
 

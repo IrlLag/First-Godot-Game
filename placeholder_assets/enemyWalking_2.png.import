@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://8dgkbwmtd2ff"
-path="res://.godot/imported/enemySwimming_2.png-4c0cbc0732264c4ea3290340bd4a0a62.ctex"
+uid="uid://bawluhr6yu5ty"
+path="res://.godot/imported/enemyWalking_2.png-3a3ee375f706b6cd21a228a4b48fb523.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/enemySwimming_2.png"
-dest_files=["res://.godot/imported/enemySwimming_2.png-4c0cbc0732264c4ea3290340bd4a0a62.ctex"]
+source_file="res://placeholder_assets/enemyWalking_2.png"
+dest_files=["res://.godot/imported/enemyWalking_2.png-3a3ee375f706b6cd21a228a4b48fb523.ctex"]
 
 [params]
 

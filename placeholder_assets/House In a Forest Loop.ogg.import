@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://cyeik07uf3wsd"
+path="res://.godot/imported/House In a Forest Loop.ogg-0cc51a8dd72aba8e5478515e31b4483a.oggvorbisstr"
+
+[deps]
+
+source_file="res://placeholder_assets/House In a Forest Loop.ogg"
+dest_files=["res://.godot/imported/House In a Forest Loop.ogg-0cc51a8dd72aba8e5478515e31b4483a.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
