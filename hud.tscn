@@ -3,6 +3,12 @@
 [ext_resource type="FontFile" uid="uid://e5wen3bu5tci" path="res://fonts/Xolonium-Regular.ttf" id="1_37p78"]
 [ext_resource type="Script" uid="uid://da36eyynegge3" path="res://hud.gd" id="1_64ctp"]
 
+[sub_resource type="InputEventAction" id="InputEventAction_7mycd"]
+action = &"start_game"
+
+[sub_resource type="Shortcut" id="Shortcut_lquwl"]
+events = [SubResource("InputEventAction_7mycd")]
+
 [node name="HUD" type="CanvasLayer" unique_id=177614500]
 script = ExtResource("1_64ctp")
 
@@ -54,6 +60,7 @@ grow_horizontal = 2
 grow_vertical = 0
 theme_override_fonts/font = ExtResource("1_37p78")
 theme_override_font_sizes/font_size = 64
+shortcut = SubResource("Shortcut_lquwl")
 text = "Start"
 
 [node name="MesageTimer" type="Timer" parent="." unique_id=1041427072]

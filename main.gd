@@ -17,15 +17,19 @@ func game_over() -> void:
 	$ScoreTimer.stop()
 	$MobTimer.stop()
 	$HUD.show_game_over()
+	$Music.stop()
+	$Death.play()
 
 #starts game
 func new_game():
+	get_tree().call_group("mobs", "queue_free")
 	score = 0
-	$Player.start($StartPosition.position)
 	$StartTimer.start()
 	$HUD.update_score(score)
 	$HUD.show_message("Get Ready")
-	get_tree().call_group("mobs", "queue_free")
+	$Death.stop()
+	$Music.play()
+	$Player.start($StartPosition.position)
 
 #decides the start position, speed, and direction of a new mob and adds it to scene
 func _on_mob_timer_timeout() -> void:
