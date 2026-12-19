@@ -55,6 +55,7 @@ curve = SubResource("Curve2D_h2yge")
 [node name="HUD" parent="." unique_id=177614500 instance=ExtResource("4_1bvp3")]
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=98905978]
+z_index = -1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
